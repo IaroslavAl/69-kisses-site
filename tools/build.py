@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://iaroslaval.github.io"
 BASE = "/69-kisses-site/"  # path of the site on the host
 EMAIL = "beldin_dev@icloud.com"
-UPDATED = "2026-11-28"
+UPDATED = "2026-11-29"
 LANGS = ["en", "ru"]
 ASSET_VERSION = "1"
 
